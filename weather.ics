@@ -13,7 +13,7 @@ X-PUBLISHED-TTL:PT1H
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
 UID:20261225-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20261225T193918Z
+DTSTAMP:20261225T234754Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20261225
 DTEND:20261225
@@ -21,15 +21,15 @@ LOCATION:Wappingers Falls, NY
 URL:https://forecast.weather.gov/MapClick.php?textField1=41.60&textField2=-
  73.89
 SUMMARY:40ºF Partly Sunny | 26ºF Partly Cloudy
-DESCRIPTION:Partly sunny, with a high near 40. West wind 12 to 17 mph, with
-  gusts as high as 31 mph.\n\nOvernight: Partly cloudy, with a low around 2
- 6. Southwest wind 7 to 10 mph, with gusts as high as 24 mph.\n\nSunrise: 7
- :20:41 AM\nSunset: 4:30:47 PM\n\nForecast Detail: https://forecast.weather
- .gov/MapClick.php?textField1=41.60&textField2=-73.89
+DESCRIPTION:Partly sunny, with a high near 40. West wind around 12 mph, wit
+ h gusts as high as 26 mph.\n\nOvernight: Partly cloudy, with a low around 
+ 26. Southwest wind 7 to 10 mph, with gusts as high as 24 mph.\n\nSunrise: 
+ 7:20:41 AM\nSunset: 4:30:47 PM\n\nForecast Detail: https://forecast.weathe
+ r.gov/MapClick.php?textField1=41.60&textField2=-73.89
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20261225T193918Z
+DTSTAMP:20261225T234754Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20261226
 DTEND:20261226
@@ -45,7 +45,7 @@ DESCRIPTION:Mostly sunny, with a high near 45. Southwest wind 7 to 12 mph,
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20261225T193918Z
+DTSTAMP:20261225T234754Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20261227
 DTEND:20261227
@@ -62,7 +62,7 @@ DESCRIPTION:Mostly cloudy, with a high near 45. East wind around 2 mph.\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:20261228-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20261225T193918Z
+DTSTAMP:20261225T234754Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20261228
 DTEND:20261228
@@ -78,7 +78,7 @@ DESCRIPTION:Rain. Mostly cloudy, with a high near 44. Chance of precipitati
 END:VEVENT
 BEGIN:VEVENT
 UID:20261229-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20261225T193918Z
+DTSTAMP:20261225T234754Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20261229
 DTEND:20261229
@@ -93,7 +93,7 @@ DESCRIPTION:Mostly sunny, with a high near 41.\n\nOvernight: Partly cloudy,
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20261225T193918Z
+DTSTAMP:20261225T234754Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20261230
 DTEND:20261230
@@ -108,7 +108,7 @@ DESCRIPTION:Mostly sunny, with a high near 38.\n\nOvernight: Partly cloudy,
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20261225T193918Z
+DTSTAMP:20261225T234754Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20261231
 DTEND:20261231
