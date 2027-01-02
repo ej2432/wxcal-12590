@@ -13,24 +13,23 @@ X-PUBLISHED-TTL:PT1H
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
 UID:20270101-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20270101T211218Z
+DTSTAMP:20270102T023045Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20270101
 DTEND:20270101
 LOCATION:Wappingers Falls, NY
 URL:https://forecast.weather.gov/MapClick.php?textField1=41.60&textField2=-
  73.89
-SUMMARY:39ºF Partly Sunny | 26ºF Mostly Cloudy; Chance Snow Showers
-DESCRIPTION:Partly sunny, with a high near 39. Wind around 0 mph.\n\nOverni
- ght: A chance of snow showers after 2am. Mostly cloudy, with a low around 
- 26. North wind 0 to 3 mph. Chance of precipitation is 50%. Little or no sn
- ow accumulation expected.\n\nSunrise: 7:22:19 AM\nSunset: 4:36:00 PM\n\nFo
- recast Detail: https://forecast.weather.gov/MapClick.php?textField1=41.60&
- textField2=-73.89
+SUMMARY:Tonight: 26ºF Mostly Cloudy; Chance Snow Showers
+DESCRIPTION:Tonight: A chance of snow showers after 2am. Mostly cloudy, wit
+ h a low around 26. North wind 0 to 3 mph. Chance of precipitation is 50%. 
+ Little or no snow accumulation expected.\n\nSunrise: 7:22:19 AM\nSunset: 4
+ :36:00 PM\n\nForecast Detail: https://forecast.weather.gov/MapClick.php?te
+ xtField1=41.60&textField2=-73.89
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20270101T211218Z
+DTSTAMP:20270102T023045Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20270102
 DTEND:20270102
@@ -47,7 +46,7 @@ DESCRIPTION:A chance of snow showers before 10am. Partly sunny, with a high
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20270101T211218Z
+DTSTAMP:20270102T023045Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20270103
 DTEND:20270103
@@ -56,13 +55,14 @@ URL:https://forecast.weather.gov/MapClick.php?textField1=41.60&textField2=-
  73.89
 SUMMARY:35ºF Sunny | 20ºF Mostly Clear
 DESCRIPTION:Sunny, with a high near 35. North wind around 10 mph, with gust
- s as high as 21 mph.\n\nOvernight: Mostly clear, with a low around 20.\n\n
- Sunrise: 7:22:27 AM\nSunset: 4:37:46 PM\n\nForecast Detail: https://foreca
- st.weather.gov/MapClick.php?textField1=41.60&textField2=-73.89
+ s as high as 21 mph.\n\nOvernight: Mostly clear, with a low around 20. Nor
+ th wind 3 to 7 mph.\n\nSunrise: 7:22:27 AM\nSunset: 4:37:46 PM\n\nForecast
+  Detail: https://forecast.weather.gov/MapClick.php?textField1=41.60&textFi
+ eld2=-73.89
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20270101T211218Z
+DTSTAMP:20270102T023045Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20270104
 DTEND:20270104
@@ -77,7 +77,7 @@ DESCRIPTION:Sunny, with a high near 39.\n\nOvernight: Mostly clear, with a
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20270101T211218Z
+DTSTAMP:20270102T023045Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20270105
 DTEND:20270105
@@ -92,7 +92,7 @@ DESCRIPTION:Sunny, with a high near 42.\n\nOvernight: Partly cloudy, with a
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20270101T211218Z
+DTSTAMP:20270102T023045Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20270106
 DTEND:20270106
@@ -107,7 +107,7 @@ DESCRIPTION:Partly sunny, with a high near 46.\n\nOvernight: A chance of ra
 END:VEVENT
 BEGIN:VEVENT
 UID:20270107-wappingers-falls-ny{41.60,-73.89}@github.com
-DTSTAMP:20270101T211218Z
+DTSTAMP:20270102T023045Z
 LAST-MODIFIED:00010101T000000Z
 DTSTART:20270107
 DTEND:20270107
@@ -117,8 +117,22 @@ URL:https://forecast.weather.gov/MapClick.php?textField1=41.60&textField2=-
 SUMMARY:49ºF Chance Light Rain | 35ºF Chance Light Rain
 DESCRIPTION:A chance of rain. Mostly cloudy, with a high near 49. Chance of
   precipitation is 30%.\n\nOvernight: A chance of rain. Mostly cloudy, with
-  a low around 35.\n\nSunrise: 7:22:15 AM\nSunset: 4:41:35 PM\n\nForecast D
- etail: https://forecast.weather.gov/MapClick.php?textField1=41.60&textFiel
- d2=-73.89
+  a low around 35. Chance of precipitation is 30%.\n\nSunrise: 7:22:15 AM\n
+ Sunset: 4:41:35 PM\n\nForecast Detail: https://forecast.weather.gov/MapCli
+ ck.php?textField1=41.60&textField2=-73.89
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-wappingers-falls-ny{41.60,-73.89}@github.com
+DTSTAMP:20270102T023045Z
+LAST-MODIFIED:00010101T000000Z
+DTSTART:20270108
+DTEND:20270108
+LOCATION:Wappingers Falls, NY
+URL:https://forecast.weather.gov/MapClick.php?textField1=41.60&textField2=-
+ 73.89
+SUMMARY:52ºF Chance Light Rain
+DESCRIPTION:A slight chance of rain. Partly sunny, with a high near 52.\n\n
+ Sunrise: 7:22:06 AM\nSunset: 4:42:35 PM\n\nForecast Detail: https://foreca
+ st.weather.gov/MapClick.php?textField1=41.60&textField2=-73.89
 END:VEVENT
 END:VCALENDAR
